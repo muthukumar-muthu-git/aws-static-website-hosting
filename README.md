@@ -41,13 +41,14 @@ flowchart TD
 
 ## 📂 Project Structure
 
+```text
 aws-static-website-hosting/
 ├── index1.html
 ├── style.css
 ├── script.js
 ├── 404.html
 └── README.md
-
+```
 ## 🎯 Learning Outcomes
 
 - AWS cloud fundamentals
