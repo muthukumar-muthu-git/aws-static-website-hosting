@@ -29,7 +29,15 @@ https://d2ffzi3p3tzsd1.cloudfront.net/
 
 ## 🏗️ Architecture
 
-User → HTTPS → CloudFront → OAC → Private S3 Bucket
+```mermaid
+flowchart TD
+    A[User / Browser] -->|HTTPS| B[Amazon CloudFront]
+    W[AWS WAF] --- B
+    B --> C[Origin Access Control]
+    C --> D[Private Amazon S3 Bucket]
+    D --> E[HTML CSS JavaScript]
+    D --> F[Custom Error Page]
+```
 
 ## 📂 Project Structure
 
